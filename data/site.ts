@@ -35,11 +35,11 @@ export const introProject: PortfolioProject = {
 
 export const reelProjects: PortfolioProject[] = [
   {
-    title: "Doctor",
+    title: "CRAVE MENU",
     category: "Reels",
-    description: "A clean, high-trust short-form edit shaped for medical and service brands.",
-    video: "/assets/videos/doctor.mp4",
-    client: "Service Brand",
+    description: "A menu-focused restaurant reel built to make the food, variety, and CRAVE experience feel immediate.",
+    video: "/assets/videos/crave-menu.mp4",
+    client: "CRAVE",
   },
   {
     title: "For Website",
@@ -49,11 +49,11 @@ export const reelProjects: PortfolioProject[] = [
     client: "Rawly Creatives",
   },
   {
-    title: "SHORT 3 Fin",
+    title: "CRAVE INTRO",
     category: "Reels",
-    description: "A sharp creator-style reel with pacing built for social retention.",
-    video: "/assets/videos/short-3-fin.mp4",
-    client: "KS5",
+    description: "A polished introduction reel designed to establish the CRAVE brand with a clear visual identity.",
+    video: "/assets/videos/crave-intro.mp4",
+    client: "CRAVE",
   },
   {
     title: "Theme Reveal",
